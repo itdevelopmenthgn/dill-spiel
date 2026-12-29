@@ -2,7 +2,9 @@
 
 Die Geschichte des Dill als 3D-Spiel: vom kleinen Dill in der Tüte bis zur Rache des Zombie-Dill, mit Döner und Urlaub.
 
-**Spielen:** `Dill-Spiel.html` herunterladen und in Chrome öffnen. Es braucht kein Internet.
+**[Jetzt spielen](https://itdevelopmenthgn.github.io/dill-spiel/)**
+
+Ohne Internet: `Dill-Spiel.html` herunterladen und in Chrome öffnen.
 
 | | Computer | Handy (quer halten) |
 |---|---|---|
